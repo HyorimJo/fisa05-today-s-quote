@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"I shall sing that first line twice, and perhaps if I sing it very quickly, I shall find myself singing the third and fourth lines before I have time to think of them, and that will be a Good Song."**  
-> — *Winnie The Pooh*
+> 💬 **"I like jumping back and forth between a few different things to let my subconscious chew on one problem while my conscious works on something else."**  
+> — *Loren Brichter*
 
-⏳ 업데이트 시간: 2026-11-28 15:32:25 (KST)
+⏳ 업데이트 시간: 2026-11-29 14:52:22 (KST)
 
 ---
 
