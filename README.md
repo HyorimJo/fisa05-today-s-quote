@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"I like jumping back and forth between a few different things to let my subconscious chew on one problem while my conscious works on something else."**  
-> — *Loren Brichter*
+> 💬 **"Good, fast, or cheap… pick two.  "**  
+> — *Old Adage*
 
-⏳ 업데이트 시간: 2026-11-29 14:52:22 (KST)
+⏳ 업데이트 시간: 2026-11-30 15:30:32 (KST)
 
 ---
 
