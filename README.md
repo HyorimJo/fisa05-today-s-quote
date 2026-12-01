@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"Good, fast, or cheap… pick two.  "**  
-> — *Old Adage*
+> 💬 **"Advertising is the one industry where all the experts seem to be the people who don’t work in it."**  
+> — *William Childs*
 
-⏳ 업데이트 시간: 2026-11-30 15:30:32 (KST)
+⏳ 업데이트 시간: 2026-12-01 23:33:23 (KST)
 
 ---
 
