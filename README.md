@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"Now that we can do anything, what should we do?  "**  
-> — *Bill Buxton*
+> 💬 **"He who cannot draw on three thousand years is living from hand to mouth."**  
+> — *Johann Wolfgang von Goethe*
 
-⏳ 업데이트 시간: 2026-12-03 05:20:09 (KST)
+⏳ 업데이트 시간: 2026-12-04 08:57:22 (KST)
 
 ---
 
