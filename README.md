@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"He who cannot draw on three thousand years is living from hand to mouth."**  
-> — *Johann Wolfgang von Goethe*
+> 💬 **"I hear and I forget. I see and I remember. I do and I understand."**  
+> — *Confucius*
 
-⏳ 업데이트 시간: 2026-12-04 08:57:22 (KST)
+⏳ 업데이트 시간: 2026-12-04 22:17:15 (KST)
 
 ---
 
