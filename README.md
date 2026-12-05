@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"I hear and I forget. I see and I remember. I do and I understand."**  
-> — *Confucius*
+> 💬 **"Creativity is magical, but is not magic."**  
+> — *Charles Limb*
 
-⏳ 업데이트 시간: 2026-12-04 22:17:15 (KST)
+⏳ 업데이트 시간: 2026-12-05 15:17:19 (KST)
 
 ---
 
