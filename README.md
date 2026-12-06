@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"Creativity is magical, but is not magic."**  
-> — *Charles Limb*
+> 💬 **"Form follows function – that has been misunderstood. Form and function should be one, joined in a spiritual union.  "**  
+> — *Frank Lloyd Wright*
 
-⏳ 업데이트 시간: 2026-12-05 15:17:19 (KST)
+⏳ 업데이트 시간: 2026-12-06 15:01:09 (KST)
 
 ---
 
