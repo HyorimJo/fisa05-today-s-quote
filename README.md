@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"Form follows function – that has been misunderstood. Form and function should be one, joined in a spiritual union.  "**  
-> — *Frank Lloyd Wright*
+> 💬 **"Get in over your head as often and as joyfully as possible.  "**  
+> — *Alexander Isley*
 
-⏳ 업데이트 시간: 2026-12-06 15:01:09 (KST)
+⏳ 업데이트 시간: 2026-12-07 15:31:35 (KST)
 
 ---
 
