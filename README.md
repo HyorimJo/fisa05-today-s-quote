@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"Get in over your head as often and as joyfully as possible.  "**  
-> — *Alexander Isley*
+> 💬 **"A logo doesn’t sell, it identifies. A logo derives its meaning from the quality of the thing it symbolizes, not the other way around. A logo is less important than the product it signifies; what it means is more important than what it looks like.  "**  
+> — *Paul Rand*
 
-⏳ 업데이트 시간: 2026-12-07 15:31:35 (KST)
+⏳ 업데이트 시간: 2026-12-08 18:59:10 (KST)
 
 ---
 
