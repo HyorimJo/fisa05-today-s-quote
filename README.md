@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"A logo doesn’t sell, it identifies. A logo derives its meaning from the quality of the thing it symbolizes, not the other way around. A logo is less important than the product it signifies; what it means is more important than what it looks like.  "**  
-> — *Paul Rand*
+> 💬 **"Form follows function – that has been misunderstood. Form and function should be one, joined in a spiritual union.  "**  
+> — *Frank Lloyd Wright*
 
-⏳ 업데이트 시간: 2026-12-08 18:59:10 (KST)
+⏳ 업데이트 시간: 2026-12-09 18:56:03 (KST)
 
 ---
 
