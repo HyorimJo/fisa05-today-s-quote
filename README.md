@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"A logo doesn’t sell, it identifies. A logo derives its meaning from the quality of the thing it symbolizes, not the other way around. A logo is less important than the product it signifies; what it means is more important than what it looks like.  "**  
-> — *Paul Rand*
+> 💬 **"There are now about as many different varieties of letters as there are different kinds of fools.  "**  
+> — *Eric Gill*
 
-⏳ 업데이트 시간: 2026-12-10 22:15:11 (KST)
+⏳ 업데이트 시간: 2026-12-11 22:52:46 (KST)
 
 ---
 
