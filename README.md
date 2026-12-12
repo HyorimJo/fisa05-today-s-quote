@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"There are now about as many different varieties of letters as there are different kinds of fools.  "**  
-> — *Eric Gill*
+> 💬 **"Here’s the world’s worst <em>idea</em> for a movie: Titanic. It did okay at the box office.  "**  
+> — *Scott Adams*
 
-⏳ 업데이트 시간: 2026-12-11 22:52:46 (KST)
+⏳ 업데이트 시간: 2026-12-12 22:50:56 (KST)
 
 ---
 
