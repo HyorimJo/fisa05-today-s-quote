@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"If you think good design is expensive, you should look at the cost of bad design."**  
-> — *Ralf Speth*
+> 💬 **"A man who stops advertising to save money is like a man who stops a clock to save time.  "**  
+> — *Henry Ford*
 
-⏳ 업데이트 시간: 2026-12-16 03:33:21 (KST)
+⏳ 업데이트 시간: 2026-12-16 20:08:40 (KST)
 
 ---
 
