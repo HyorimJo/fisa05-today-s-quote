@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"A man who stops advertising to save money is like a man who stops a clock to save time.  "**  
-> — *Henry Ford*
+> 💬 **"We are so busying measuring public opinion that we forget we can mold it. We are so busy listening to statistics we forget we can create them."**  
+> — *Bill Bernbach*
 
-⏳ 업데이트 시간: 2026-12-16 20:08:40 (KST)
+⏳ 업데이트 시간: 2026-12-17 13:49:12 (KST)
 
 ---
 
