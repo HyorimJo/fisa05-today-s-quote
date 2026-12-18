@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"We are so busying measuring public opinion that we forget we can mold it. We are so busy listening to statistics we forget we can create them."**  
-> — *Bill Bernbach*
+> 💬 **"Good communication is as stimulating as black coffee, and just as hard to sleep after.  "**  
+> — *Anne Morrow Lindbergh*
 
-⏳ 업데이트 시간: 2026-12-17 13:49:12 (KST)
+⏳ 업데이트 시간: 2026-12-18 13:08:02 (KST)
 
 ---
 
