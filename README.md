@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"A picture is worth a thousand dollars.  "**  
-> — *Marty Neumeier*
+> 💬 **"It takes a lot of effort to make something seem effortless."**  
+> — *Alexander Isley*
 
-⏳ 업데이트 시간: 2026-12-20 12:50:37 (KST)
+⏳ 업데이트 시간: 2026-12-21 13:13:16 (KST)
 
 ---
 
