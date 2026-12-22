@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"It takes a lot of effort to make something seem effortless."**  
-> — *Alexander Isley*
+> 💬 **"Every designers’ dirty little secret is that they copy other designers’ work. They see work they like, and they imitate it. Rather cheekily, they call this inspiration.  "**  
+> — *Aaron Russell*
 
-⏳ 업데이트 시간: 2026-12-21 13:13:16 (KST)
+⏳ 업데이트 시간: 2026-12-22 14:43:30 (KST)
 
 ---
 
