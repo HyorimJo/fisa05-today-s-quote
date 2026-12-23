@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"Every designers’ dirty little secret is that they copy other designers’ work. They see work they like, and they imitate it. Rather cheekily, they call this inspiration.  "**  
-> — *Aaron Russell*
+> 💬 **"Hackers don’t need idea people when they are the idea people."**  
+> — *Marc Grabanski*
 
-⏳ 업데이트 시간: 2026-12-22 14:43:30 (KST)
+⏳ 업데이트 시간: 2026-12-23 13:57:05 (KST)
 
 ---
 
