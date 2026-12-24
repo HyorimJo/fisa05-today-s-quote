@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"Hackers don’t need idea people when they are the idea people."**  
-> — *Marc Grabanski*
+> 💬 **"There is no design without discipline. There is no discipline without intelligence.  "**  
+> — *Massimo Vignelli*
 
-⏳ 업데이트 시간: 2026-12-23 13:57:05 (KST)
+⏳ 업데이트 시간: 2026-12-24 14:02:17 (KST)
 
 ---
 
