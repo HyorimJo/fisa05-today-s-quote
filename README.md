@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"There is no design without discipline. There is no discipline without intelligence.  "**  
-> — *Massimo Vignelli*
+> 💬 **"Innovation is seldom hindered by platform.  "**  
+> — *Blue Saunders*
 
-⏳ 업데이트 시간: 2026-12-24 14:02:17 (KST)
+⏳ 업데이트 시간: 2026-12-25 13:50:26 (KST)
 
 ---
 
