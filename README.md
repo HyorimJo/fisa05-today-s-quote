@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"Innovation is seldom hindered by platform.  "**  
-> — *Blue Saunders*
+> 💬 **"Where I come from, gettin’ visual is habitual."**  
+> — *GZA*
 
-⏳ 업데이트 시간: 2026-12-25 13:50:26 (KST)
+⏳ 업데이트 시간: 2026-12-26 13:47:23 (KST)
 
 ---
 
