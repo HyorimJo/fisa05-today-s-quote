@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"The amount a person uses his imagination is inversely proportional to the amount of punishment he will receive for using it.  "**  
-> — *Anonymous*
+> 💬 **"The grid system is an aid, not a guarantee.  "**  
+> — *Josef Muller-Brockmann*
 
-⏳ 업데이트 시간: 2026-12-27 13:34:27 (KST)
+⏳ 업데이트 시간: 2026-12-28 13:58:13 (KST)
 
 ---
 
