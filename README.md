@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"The grid system is an aid, not a guarantee.  "**  
-> — *Josef Muller-Brockmann*
+> 💬 **"If advertisers spent the same amount of money on improving their products as they do on advertising then they wouldn’t have to advertise them."**  
+> — *Will Rogers*
 
-⏳ 업데이트 시간: 2026-12-28 13:58:13 (KST)
+⏳ 업데이트 시간: 2026-12-29 15:04:15 (KST)
 
 ---
 
