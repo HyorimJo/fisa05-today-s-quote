@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"If advertisers spent the same amount of money on improving their products as they do on advertising then they wouldn’t have to advertise them."**  
-> — *Will Rogers*
+> 💬 **"Wonderfully designed > beautifully designed. Any day."**  
+> — *Daniel Burka*
 
-⏳ 업데이트 시간: 2026-12-29 15:04:15 (KST)
+⏳ 업데이트 시간: 2026-12-30 14:09:07 (KST)
 
 ---
 
