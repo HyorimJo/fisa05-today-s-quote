@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"Most of what we see that we call information doesn’t inform, and most questions do not have a quest."**  
-> — *Richard Saul Wurman*
+> 💬 **"If advertisers spent the same amount of money on improving their products as they do on advertising then they wouldn’t have to advertise them."**  
+> — *Will Rogers*
 
-⏳ 업데이트 시간: 2026-12-31 14:12:57 (KST)
+⏳ 업데이트 시간: 2027-01-01 14:37:11 (KST)
 
 ---
 
