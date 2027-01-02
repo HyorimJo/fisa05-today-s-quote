@@ -1,10 +1,10 @@
 
 # 📘 Daily Design Quote
 
-> 💬 **"If advertisers spent the same amount of money on improving their products as they do on advertising then they wouldn’t have to advertise them."**  
-> — *Will Rogers*
+> 💬 **"I know the price of success: dedication, hard work & an unremitting devotion to the things you want to see happen.  "**  
+> — *Frank Lloyd Wright*
 
-⏳ 업데이트 시간: 2027-01-01 14:37:11 (KST)
+⏳ 업데이트 시간: 2027-01-02 14:00:00 (KST)
 
 ---
 
